@@ -1,0 +1,11 @@
+# Credenciais: nunca vão para o GitHub
+.env
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.pyc
+.venv/
+
+# Anotações locais
+CLAUDE.md
+Projeto de automação QA no VS Code com Claude Code.md
