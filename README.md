@@ -180,8 +180,8 @@ Legenda: ✅ passa · ❌ falha de propósito (bug encontrado). Situação na ú
 
 A API não tem rotas para editar produto, consultar por ID nem gerenciar administradores (só `/register` e `/login`). A falta dessas funcionalidades foi registrada como achado da auditoria, e os casos de teste correspondentes foram documentados manualmente na planilha de testes.
 
-## Autor
+## Autores
 
-**Caio Lemos**: automação de testes de API e Web.
+**Caio Lemos, Giacomo Pagliari, Maria Steffanie e Gustavo Emidio**: automação de testes de API e Web em curso de QA pelo instituto Joga Junto e Ilhabela Tech.
 
 Trabalho desenvolvido em equipe no curso de QA do Instituto Joga Junto. Os testes manuais, a planilha de bugs, o plano de testes e a apresentação foram produzidos pela equipe.
