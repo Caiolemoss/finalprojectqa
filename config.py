@@ -21,3 +21,7 @@ ARQUIVOS = Path(__file__).resolve().parent / "arquivos"
 # Credenciais vêm do .env ou do terminal, nunca escritas no código
 EMAIL = os.environ.get("LOJA_EMAIL")
 SENHA = os.environ.get("LOJA_SENHA")
+
+# Segundos que o navegador fica aberto no fim de cada teste Web, para ver o resultado
+# ou gravar o vídeo. 0 = fecha na hora (padrão). Ex.: PAUSA_FINAL=5 no .env.
+PAUSA_FINAL = float(os.environ.get("PAUSA_FINAL", "0"))

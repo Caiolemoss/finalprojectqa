@@ -1,8 +1,10 @@
+import time
 import unittest
 
 from selenium import webdriver
 
 import massa
+from config import PAUSA_FINAL
 from pages.login_page import LoginPage
 from pages.produtos_page import ProdutosPage
 
@@ -25,6 +27,7 @@ class TestCT02Cadastro(unittest.TestCase):
         self.produtos.abrir_formulario()
 
     def tearDown(self):
+        time.sleep(PAUSA_FINAL)  # deixa a tela final visível antes de fechar
         self.driver.quit()
         massa.excluir_produtos_do_usuario(self.token)
 

@@ -1,9 +1,10 @@
+import time
 import unittest
 import uuid
 
 from selenium import webdriver
 
-from config import EMAIL, SENHA
+from config import EMAIL, PAUSA_FINAL, SENHA
 from pages.login_page import LoginPage
 from pages.produtos_page import ProdutosPage
 
@@ -18,6 +19,7 @@ class TestCT01Login(unittest.TestCase):
         self.driver.implicitly_wait(10)
 
     def tearDown(self):
+        time.sleep(PAUSA_FINAL)  # deixa a tela final visível antes de fechar
         self.driver.quit()
 
     def test_ct01_01_login_com_credenciais_validas(self):
