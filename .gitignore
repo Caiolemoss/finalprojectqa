@@ -6,9 +6,5 @@ __pycache__/
 *.pyc
 .venv/
 
-# Anotações locais
-CLAUDE.md
-Projeto de automação QA no VS Code com Claude Code.md
-
 # Material da apresentação (slides, logos e vídeos)
 apresentacao/
